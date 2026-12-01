@@ -1,0 +1,26 @@
+[
+  {
+    "id": "6ab38761-d508-421b-8ef2-d8b347935b67",
+    "title": "Game of Thrones",
+    "author": "George R.R. Martin",
+    "status": "unread",
+    "description": "Fantasy in the world of Game of Thrones",
+    "date": "2026-09-22T06:15:57.279Z"
+  },
+  {
+    "id": "b7c49272-e619-432c-9fa3-e9c458046c78",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "status": "unread",
+    "description": "A fantasy adventure about Bilbo Baggins",
+    "date": "2026-09-22T06:20:00.000Z"
+  },
+  {
+    "id": "c8d50383-f72a-443d-ab14-fa5a69057d89",
+    "title": "The Last Wish",
+    "author": "Andrzej Sapkowski",
+    "status": "unread",
+    "description": "Fantasy stories featuring Geralt of Rivia, the Witcher",
+    "date": "2026-09-22T06:25:00.000Z"
+  }
+]
